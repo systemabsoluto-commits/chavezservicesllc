@@ -19,8 +19,8 @@ export default function Hero() {
           position: "absolute",
           inset: 0,
           background: `
-            linear-gradient(135deg, rgba(15,36,64,0.92) 0%, rgba(15,36,64,0.7) 50%, rgba(15,36,64,0.85) 100%),
-            url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80')
+            linear-gradient(135deg, rgba(46,63,82,0.92) 0%, rgba(46,63,82,0.7) 50%, rgba(46,63,82,0.88) 100%),
+            url('/projects/commercial.jpg')
           `,
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -52,14 +52,14 @@ export default function Hero() {
                 gap: "0.5rem",
                 padding: "0.375rem 1rem",
                 borderRadius: 4,
-                background: "rgba(201,54,54,0.12)",
+                background: "rgba(35,78,53,0.12)",
                 color: "var(--accent)",
                 fontSize: "0.8rem",
                 fontWeight: 600,
                 textTransform: "uppercase",
                 letterSpacing: "1.5px",
                 marginBottom: "1.5rem",
-                border: "1px solid rgba(201,54,54,0.2)",
+                border: "1px solid rgba(35,78,53,0.2)",
               }}
             >
               <CheckCircle size={14} />

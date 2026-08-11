@@ -12,7 +12,7 @@ const services = [
       "House Foundations",
       "Steps & Concrete Walls",
     ],
-    color: "#1b3a5c",
+    color: "#3a4e63",
   },
   {
     icon: PaintBucket,
@@ -24,7 +24,7 @@ const services = [
       "Pressure Washing",
       "Siding Painting",
     ],
-    color: "#2a5298",
+    color: "#52677e",
   },
   {
     icon: Fence,
@@ -34,7 +34,7 @@ const services = [
       "Fence Painting",
       "Metal Fencing & Gates",
     ],
-    color: "#c93636",
+    color: "#234e35",
   },
   {
     icon: Wrench,
@@ -46,7 +46,7 @@ const services = [
       "Portable Welding & Repairs",
       "Metal Fabrication",
     ],
-    color: "#2d6a4f",
+    color: "#1b3d2b",
   },
   {
     icon: Building2,
@@ -56,7 +56,7 @@ const services = [
       "Foundation Installation & Repair",
       "Home Additions",
     ],
-    color: "#7c3aed",
+    color: "#2e3f52",
   },
   {
     icon: TreePine,
@@ -67,7 +67,7 @@ const services = [
       "Tree Topping",
       "Tree Pruning",
     ],
-    color: "#059669",
+    color: "#2d6a4f",
   },
 ];
 

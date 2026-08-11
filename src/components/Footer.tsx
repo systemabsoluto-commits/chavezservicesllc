@@ -98,9 +98,9 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Chavez Services LLC. All rights reserved.
           </p>
           <button onClick={scrollToTop}
-            style={{ background: "rgba(201,54,54,0.12)", border: "none", borderRadius: 6, width: 36, height: 36, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", color: "var(--accent)", transition: "background 0.2s" }}
-            onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(201,54,54,0.25)")}
-            onMouseLeave={(e) => (e.currentTarget.style.background = "rgba(201,54,54,0.12)")}
+            style={{ background: "rgba(35,78,53,0.12)", border: "none", borderRadius: 6, width: 36, height: 36, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", color: "var(--accent)", transition: "background 0.2s" }}
+            onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(35,78,53,0.25)")}
+            onMouseLeave={(e) => (e.currentTarget.style.background = "rgba(35,78,53,0.12)")}
           >
             <ChevronUp size={18} />
           </button>

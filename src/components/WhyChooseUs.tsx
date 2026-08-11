@@ -52,7 +52,7 @@ export default function WhyChooseUs() {
               whileHover={{
                 y: -4,
                 background: "rgba(255,255,255,0.06)",
-                borderColor: "rgba(201,54,54,0.3)",
+                borderColor: "rgba(35,78,53,0.3)",
               }}
             >
               <div
@@ -60,7 +60,7 @@ export default function WhyChooseUs() {
                   width: 44,
                   height: 44,
                   borderRadius: 8,
-                  background: "rgba(201,54,54,0.12)",
+                  background: "rgba(35,78,53,0.12)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",

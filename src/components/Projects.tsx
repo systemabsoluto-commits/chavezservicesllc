@@ -6,32 +6,42 @@ const projects = [
   {
     title: "Concrete Driveway Installation",
     category: "Concrete",
-    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
+    image: "/projects/concrete-driveway.jpg",
   },
   {
-    title: "Custom Welding & Metal Gates",
-    category: "Welding",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80",
+    title: "Concrete Patio",
+    category: "Concrete",
+    image: "/projects/concrete-patio.jpg",
   },
   {
-    title: "Interior Painting Renovation",
-    category: "Painting",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
+    title: "Bath Remodeling",
+    category: "Remodeling",
+    image: "/projects/bath-remodel-1.jpg",
+  },
+  {
+    title: "House Remodeling",
+    category: "Remodeling",
+    image: "/projects/house-remodel-1.jpg",
   },
   {
     title: "Residential Fence Installation",
     category: "Fence",
-    image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80",
+    image: "/projects/fence.jpg",
   },
   {
-    title: "Home Addition & Framing",
-    category: "Construction",
-    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
+    title: "Commercial Project",
+    category: "Commercial",
+    image: "/projects/commercial.jpg",
   },
   {
     title: "Tree Trimming & Removal",
     category: "Tree Services",
-    image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&q=80",
+    image: "/projects/tree-1.jpg",
+  },
+  {
+    title: "Interior Laundry Renovation",
+    category: "Remodeling",
+    image: "/projects/laundry.jpg",
   },
 ];
 
@@ -89,7 +99,7 @@ export default function Projects() {
                 style={{
                   position: "absolute",
                   inset: 0,
-                  background: "linear-gradient(to top, rgba(15,36,64,0.85) 0%, transparent 60%)",
+                  background: "linear-gradient(to top, rgba(46,63,82,0.85) 0%, transparent 60%)",
                   display: "flex",
                   flexDirection: "column",
                   justifyContent: "flex-end",

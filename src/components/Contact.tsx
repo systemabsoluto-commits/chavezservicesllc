@@ -65,7 +65,7 @@ export default function Contact() {
                       width: 48,
                       height: 48,
                       borderRadius: 8,
-                      background: "rgba(201,54,54,0.08)",
+                      background: "rgba(35,78,53,0.08)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",

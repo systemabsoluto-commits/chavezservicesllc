@@ -57,7 +57,7 @@ export default function Testimonials() {
             >
               <Quote
                 size={28}
-                color="rgba(201,54,54,0.12)"
+                color="rgba(35,78,53,0.12)"
                 style={{ position: "absolute", top: "1.5rem", right: "1.5rem" }}
               />
               <div style={{ display: "flex", gap: "0.2rem", marginBottom: "1rem" }}>

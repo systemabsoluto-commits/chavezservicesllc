@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Shield, Users, HardHat, Award, Building2 } from "lucide-react";
+import { Shield, Users, HardHat, Award } from "lucide-react";
 
 const stats = [
   { icon: Award, value: "15+", label: "Years in Business" },
@@ -59,7 +59,7 @@ export default function About() {
                         width: 20,
                         height: 20,
                         borderRadius: "50%",
-                        background: "rgba(201,54,54,0.1)",
+                        background: "rgba(35,78,53,0.1)",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
@@ -67,7 +67,7 @@ export default function About() {
                       }}
                     >
                       <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-                        <path d="M1 4L3.5 6.5L9 1" stroke="#c93636" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M1 4L3.5 6.5L9 1" stroke="#234e35" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                       </svg>
                     </div>
                     {item}
@@ -127,57 +127,59 @@ export default function About() {
           >
             <div
               style={{
-                aspectRatio: "1",
+                gridColumn: "span 2",
+                aspectRatio: "16/9",
                 borderRadius: "var(--radius-lg)",
-                background: "linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                color: "rgba(255,255,255,0.08)",
-                fontSize: "4rem",
-                fontWeight: 900,
+                background: "url('/projects/founder.jpg') center/cover no-repeat",
+                overflow: "hidden",
+                position: "relative",
               }}
             >
-              CS
+              <div
+                style={{
+                  position: "absolute",
+                  bottom: 0,
+                  left: 0,
+                  right: 0,
+                  padding: "1.5rem",
+                  background: "linear-gradient(to top, rgba(35,49,63,0.7), transparent)",
+                }}
+              >
+                <div style={{ color: "white", fontWeight: 700, fontSize: "1rem" }}>
+                  German Chavez, Founder
+                </div>
+              </div>
             </div>
             <div
               style={{
                 aspectRatio: "1",
                 borderRadius: "var(--radius-lg)",
-                background: "linear-gradient(135deg, var(--accent) 0%, #e86969 100%)",
+                background: "url('/projects/concrete-patio.jpg') center/cover no-repeat",
+              }}
+            />
+            <div
+              style={{
+                aspectRatio: "1",
+                borderRadius: "var(--radius-lg)",
+                background: "url('/projects/house-remodel-2.jpg') center/cover no-repeat",
                 marginTop: "2rem",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
               }}
-            >
-              <HardHat size={64} color="rgba(255,255,255,0.15)" />
-            </div>
+            />
             <div
               style={{
                 aspectRatio: "1",
                 borderRadius: "var(--radius-lg)",
-                background: "var(--bg-light)",
+                background: "url('/projects/concrete-walkway.jpg') center/cover no-repeat",
                 marginBottom: "2rem",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
               }}
-            >
-              <Building2 size={64} color="var(--primary)" />
-            </div>
+            />
             <div
               style={{
                 aspectRatio: "1",
                 borderRadius: "var(--radius-lg)",
-                background: "var(--primary-dark)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
+                background: "url('/projects/bath-remodel-2.jpg') center/cover no-repeat",
               }}
-            >
-              <Shield size={64} color="rgba(255,255,255,0.1)" />
-            </div>
+            />
           </motion.div>
         </div>
 
@@ -208,7 +210,7 @@ export default function About() {
                   width: 44,
                   height: 44,
                   borderRadius: 8,
-                  background: "rgba(201,54,54,0.08)",
+                  background: "rgba(35,78,53,0.08)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
