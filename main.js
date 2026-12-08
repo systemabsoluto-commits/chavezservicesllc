@@ -132,5 +132,18 @@
       '&body=' + encodeURIComponent(body);
   });
 
+  // Meta Pixel events: calls, WhatsApp, Messenger and quote form
+  function track(ev, data) { if (window.fbq) fbq('track', ev, data || {}); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href');
+    if (h.indexOf('tel:') === 0) track('Contact', { method: 'phone' });
+    else if (h.indexOf('wa.me') > -1) track('Contact', { method: 'whatsapp' });
+    else if (h.indexOf('m.me') > -1) track('Contact', { method: 'messenger' });
+    else if (h.indexOf('sms:') === 0) track('Contact', { method: 'sms' });
+  });
+  if (form) form.addEventListener('submit', function () { track('Lead', { content_name: form.service.value }); });
+
   document.getElementById('y').textContent = new Date().getFullYear();
 })();
